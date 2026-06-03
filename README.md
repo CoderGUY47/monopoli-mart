@@ -65,10 +65,10 @@ Most skincare eCommerce platforms are built on generic templates — slow, visua
 <table>
   <tr>
     <td width="50%">
-      <img src="https://images.unsplash.com/photo-1771329064159-33f758d91f4a?q=80&w=880&h=495&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Monopoly-Mart Preview 1" width="100%" style="border-radius:8px;aspect-ratio:16/9;object-fit:cover" />
+      <img src="./public/assets/screenshot_1.png" alt="Monopoly-Mart Hero Preview" width="100%" style="border-radius:8px;aspect-ratio:16/9;object-fit:cover" />
     </td>
     <td width="50%">
-      <img src="https://images.unsplash.com/photo-1633690675360-fdd5ce31ce5d?q=80&w=880&h=495&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Monopoly-Mart Preview 2" width="100%" style="border-radius:8px;aspect-ratio:16/9;object-fit:cover" />
+      <img src="./public/assets/screenshot_2.png" alt="Monopoly-Mart Explore Preview" width="100%" style="border-radius:8px;aspect-ratio:16/9;object-fit:cover" />
     </td>
   </tr>
   <tr>
